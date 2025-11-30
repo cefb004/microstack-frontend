@@ -1,6 +1,45 @@
-# Frontend
+# Microstack Frontend
 
+The official Angular frontend for the **Microstack** platform.  
+This application provides the complete user interface and communicates exclusively through the **API Gateway**, interacting with the distributed microservices architecture (Users, Orders, Inventory, Notifications).
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.7.
+
+---
+
+## 🚀 Features
+
+- Modular and scalable Angular application  
+- Fully decoupled from backend implementation  
+- Integrated with the API Gateway  
+- Ready to consume distributed microservices  
+- Modern UI architecture using Angular Material  
+
+---
+
+## 📦 Tech Stack
+
+- **Angular 17+**
+- **TypeScript**
+- **Angular Material**
+- **RxJS**
+- Communicates with backend through **REST via API Gateway**
+
+---
+
+## 📁 Project Structure
+
+``` text
+microstack-frontend/
+├── src/
+│ ├── app/
+│ ├── assets/
+│ ├── environments/
+│ └── index.html
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
 ## Development server
 
